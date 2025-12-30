@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSC Health App</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #6a11cb, #2575fc);
+        color: #fff;
+        margin: 0;
+        padding: 20px;
+    }
+    h1, h2 {
+        text-align: center;
+    }
+    section {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 10px;
+    }
+    input, select, button {
+        padding: 8px;
+        margin: 5px;
+        border-radius: 5px;
+        border: none;
+    }
+    button {
+        cursor: pointer;
+        background-color: #ffdd59;
+        color: #000;
+        font-weight: bold;
+    }
+    ul { list-style: none; padding-left: 0; }
+    li { margin: 5px 0; display: flex; justify-content: space-between; align-items: center; }
+    span button { margin-left: 5px; }
+</style>
+</head>
+<body>
+
+<h1>PSC Health App</h1>
+
+<section>
+    <h2>BMI Calculator</h2>
+    <input type="number" id="weight" placeholder="Weight (kg)">
+    <input type="number" id="height" placeholder="Height (m)">
+    <button id="bmiBtn">Calculate BMI</button>
+    <p id="bmiResult"></p>
+</section>
+
+<section>
+    <h2>Register User</h2>
+    <input type="text" id="name" placeholder="Name">
+    <input type="number" id="age" placeholder="Age">
+    <select id="gender">
+        <option value="">Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+    <input type="number" id="heightUser" placeholder="Height (m)">
+    <input type="number" id="weightUser" placeholder="Weight (kg)">
+    <select id="goal">
+        <option value="">Goal</option>
+        <option value="Gain">Gain</option>
+        <option value="Lose">Lose</option>
+        <option value="Maintain">Maintain</option>
+    </select>
+    <button id="registerBtn">Register User</button>
+    <p id="userResult"></p>
+</section>
+
+<section>
+    <h2>Users List</h2>
+    <button id="loadUsersBtn">Load Users</button>
+    <ul id="usersList"></ul>
+</section>
+
+<section>
+    <h2>Meal Plans</h2>
+    <button id="loadMealPlansBtn">Load Meal Plans</button>
+    <ul id="mealPlansList"></ul>
+</section>
+
+<section>
+    <h2>Charities</h2>
+    <button id="loadCharitiesBtn">Load Charities</button>
+    <ul id="charitiesList"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

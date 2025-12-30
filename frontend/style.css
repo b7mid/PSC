@@ -1,0 +1,111 @@
+/* General styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+    margin: 0;
+    padding: 0 20px;
+    color: #333;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    color: #1f2937;
+    margin-top: 30px;
+    font-size: 2.5rem;
+}
+
+/* Section styles */
+section {
+    background: #ffffff;
+    padding: 20px 30px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    max-width: 500px;
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+/* Subheadings */
+h2 {
+    color: #0f4c81;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Inputs and select */
+input, select {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 1rem;
+    transition: border 0.3s;
+}
+
+input:focus, select:focus {
+    border: 2px solid #0f4c81;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    background: #0f4c81;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #1e70b8;
+    transform: translateY(-2px);
+}
+
+/* Result text */
+p {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+    color: #1f2937;
+}
+
+/* Users list */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li {
+    background: #f1f5f9;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+ul li:hover {
+    background: #dbeafe;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    section {
+        margin: 15px 10px;
+        padding: 15px 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
